@@ -6,3 +6,10 @@ pandas==2.3.1
 # pip list
 # pip freeze > requirements.txt ->일반적인 requirements.txt 생성 커맨드
 # pip list -- format = freeze > requirements.txt #최종형태(불필요한 옵션 제거)
+
+# git status
+# git add . or git add 대상파일명
+# git commit
+# git commit -m "Update requirements.txt"
+# git push origin main
+# 앱지우는 법 streamlit cloud my apps 창에서 ...-> delete 버튼 클릭
